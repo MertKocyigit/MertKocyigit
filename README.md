@@ -1,8 +1,8 @@
 # Mert Koçyiğit
 
-Software engineering student at İzmir University of Economics. I work on data quality, statistical analysis and applied machine learning. I also build and backtest systematic trading strategies.
+Software engineering student at İzmir University of Economics. I work on data quality, statistical analysis and applied machine learning. I also build trading tools in Rust and Python.
 
-[Portfolio](https://mertkocyigit.github.io/) · [LinkedIn](https://www.linkedin.com/in/mert-ko%C3%A7yi%C4%9Fit-394044240/) · [Email](mailto:mert.yigitkoc03@gmail.com)
+[Portfolio](https://mertkocyigit.github.io/) · [Projects by phase](https://mertkocyigit.github.io/#roadmap) · [LinkedIn](https://www.linkedin.com/in/mert-ko%C3%A7yi%C4%9Fit-394044240/) · [Email](mailto:mert.yigitkoc03@gmail.com)
 
 ## Selected work
 
@@ -15,6 +15,10 @@ Software engineering student at İzmir University of Economics. I work on data q
 | [Pandas vs Polars](https://github.com/MertKocyigit/pandas-vs-polars) | Across 300 trials at four scales, eager Polars led four workloads at 10 million rows. Lazy Polars led window ranking. | [Compare runtimes](https://github.com/MertKocyigit/pandas-vs-polars/blob/main/docs/decision-guide.md) |
 | [Probability simulations](https://github.com/MertKocyigit/stats-simulations) | In a Monty Hall simulation, switching doors won 66.45% of the time. Explore how repeated sampling changes a distribution. | [Check the results](https://github.com/MertKocyigit/stats-simulations/blob/main/artifacts/summary.json) |
 
+## Private work
+
+**Rust trading bot** · I built a bot in Rust to backtest systematic trading strategies on historical data. The source code and strategy details are private.
+
 ## Study materials
 
 [Math notes](https://github.com/MertKocyigit/math-notes) · [120 Python drills](https://github.com/MertKocyigit/python-drills) · [Visualization gallery](https://github.com/MertKocyigit/viz-gallery) · [24 algorithm problems](https://github.com/MertKocyigit/dsa-solutions)
@@ -22,7 +26,7 @@ Software engineering student at İzmir University of Economics. I work on data q
 ## Tools I use
 
 - **Data and modeling** · Python, NumPy, pandas, Polars, Matplotlib, scikit-learn and SQL
-- **Software engineering** · Java, Git, pytest, GitHub Actions, Pydantic and command-line tools
+- **Software engineering** · Rust, Java, Git, pytest, GitHub Actions, Pydantic and command-line tools
 - **Quantitative research** · Monte Carlo simulations, walk-forward validation and Pine Script
 
 I'm preparing for graduate study in machine learning in Germany. My current focus is comparing models on the same data splits and making experiments easy to reproduce.
