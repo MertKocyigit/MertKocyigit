@@ -2,7 +2,7 @@
 
 Software engineering student at İzmir University of Economics. I work on data quality, statistical analysis and applied machine learning. I also build trading tools in Rust and Python.
 
-[Portfolio](https://mertkocyigit.github.io/) · [Projects by phase](https://mertkocyigit.github.io/#roadmap) · [LinkedIn](https://www.linkedin.com/in/mert-ko%C3%A7yi%C4%9Fit-394044240/) · [Email](mailto:mert.yigitkoc03@gmail.com)
+[Portfolio](https://mertkocyigit.github.io/) · [LinkedIn](https://www.linkedin.com/in/mert-ko%C3%A7yi%C4%9Fit-394044240/) · [Email](mailto:mert.yigitkoc03@gmail.com)
 
 ## Selected work
 
